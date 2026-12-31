@@ -2,12 +2,12 @@ lockfileVersion: 5.4
 
 specifiers:
   '@cloudflare/workers-types': ^4.20221111.1
-  hono: ^2.7.1
+  hono: ^5.0.0
   typescript: ^4.9.4
   wrangler: 2.6.2
 
 dependencies:
-  hono: 2.7.1
+  hono: 5.0.7
 
 devDependencies:
   '@cloudflare/workers-types': 4.20221111.1
@@ -571,9 +571,9 @@ packages:
       is-glob: 4.0.3
     dev: true
 
-  /hono/2.7.1:
-    resolution: {integrity: sha512-hx2pTusx2hD8IAiQfXXX9iapOuqGTJapqX3hg5a7bC7FQemFEiQfVNK/r5F4GnsdJB7AlsGT4ah9fIYh3vmJnw==}
-    engines: {node: '>=16.0.0'}
+  /hono/5.0.7:
+    resolution: {integrity: sha512-YZ0M/t5liB3gN9ik2qzVucEixBVRT/Yv3RL4WrQH+LHD1Bkxk3GKaHJ+eAj+4LtLq+2rA1Ce2tsaO2pNW3e5nQ==}
+    engines: {node: '>=22.12.0'}
     dev: false
 
   /html-rewriter-wasm/0.4.1:
